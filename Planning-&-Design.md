@@ -26,6 +26,9 @@ Basic self-hosted system should have only two programs: shell that user operates
 
 ## Concrete goals
 
-- Kernel confirming to POSIX, able to run GNU programs (like bash, git)
+- Kernel confirming to POSIX
+- Able to run GNU programs (like bash, git)
 - Compiler, Linker and Loader
 - System image with shell and compiler
+- Implement C stdlib using musl
+- ELF file format support
