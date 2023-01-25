@@ -1,1 +1,7 @@
 * [System V i386 ABI](https://www.uclibc.org/docs/psABI-i386.pdf)
+* [System V amd64 ABI](https://refspecs.linuxbase.org/elf/x86_64-abi-0.99.pdf)
+* [Recursive Make considered harmful](https://grosskurth.ca/bib/1997/miller.pdf)
+* [Amd64 and va_arg](https://blog.nelhage.com/2010/10/amd64-and-va_arg/)
+* [Writing a Simple Operating System](https://www.cs.bham.ac.uk/~exr/lectures/opsys/10_11/lectures/os-dev.pdf)
+* [Osdev wiki](https://wiki.osdev.org/Expanded_Main_Page)
+* [Everything you never wanted to know about linker script](https://mcyoung.xyz/2021/06/01/linker-script/)
